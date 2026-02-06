@@ -358,7 +358,7 @@ See [LICENSE](LICENSE) file for full details.
 
 ## 👥 Authors
 
-- **Original Developer** - Initial work and concept
+- **Original Developer** - nikegordonhop-creator
 - **Contributors** - See [CONTRIBUTORS.md](CONTRIBUTORS.md)
 
 ---
